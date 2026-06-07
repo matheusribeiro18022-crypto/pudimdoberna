@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Pudim_do_Berna </title>
+
+    <!-- Font Awesome (ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QR Code Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode.js/1.5.3/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ========== CABEÇALHO / NAVEGAÇÃO ========== -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="./img/logo.jpg" alt="Logo Pudim Delícia">
+                <i class="fas fa-candy-cane"></i>
+                <span>Pudim do Berna</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#sabores">Sabores</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== SEÇÃO HOME (HERO) ========== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>O verdadeiro <span class="destaque-texto">pudim artesanal</span> que derrete na boca</h1>
+                <p>​"Feito com a receita tradicional, super cremoso e sem furinhos."​"Aquele sabor caseiro inesquecível
+                    que derret​e. O equilíbrio perfeito entre a cremosidade e a calda de caramelo."​"Cremoso, saboroso e
+                    feito com ingredientes selecionados."</p>
+                <a href="https://wa.me/5519997757285" target="_blank" rel="noopener" class="btn-principal">
+                    <i class="fab fa-whatsapp"></i> Faça seu pedido
+                </a>
+                <a href="#sabores" class="btn-secundario">Conheça nossos sabores</a>
+            </div>
+            <div class="hero-image">
+                <img src="./img/home-capa.jpg" alt="Pudim Delícia">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SEÇÃO SOBRE ========== -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <h2>Conheça <span class="destaque-texto"> Minha história</span> é como faço o melhor pudim da região
+                </h2>
+                <p>Tudo começou de forma despretensiosa, bem lá do zero. No início, não havia um plano de negócios
+                    estruturado ou a ambição de criar uma grande marca — havia apenas uma paixão genuína e a vontade de
+                    fazer algo bem feito. Criáva pra mim mesmos, cuidando de cada detalhe com carinho.​Mas as coisas
+                    bem-feitas têm um jeito próprio de crescer. Uma pessoa gostou, indicou para outra, e o que era
+                    apenas um projeto pessoal começou a ganhar vida própria. Foi crescendo aos poucos, errando,
+                    aprendendo e evoluindo a cada feedback. Hoje, olhar para trás e ver onde cheguei me enche de
+                    orgulho. Não vendo apenas produtos/serviços: entrego um pedaço da dedicação que me trouxe até aqui.
+                </p>
+                <div class="diferenciais">
+                    <div class="diferencial">
+                        <i class="fas fa-star"></i>
+                        <h3>Ingredientes Premium</h3>
+                        <p>Leite fresco, ovos caipiras e baunilha natural</p>
+                    </div>
+                    <div class="diferencial">
+                        <i class="fas fa-heart"></i>
+                        <h3>Feito com amor</h3>
+                        <p>Receita caseira, sem conservantes ou corantes</p>
+                    </div>
+                    <div class="diferencial">
+                        <i class="fas fa-truck"></i>
+                        <h3>Entrega rápida</h3>
+                        <p>Embalagem especial que mantém a textura perfeita</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SEÇÃO SABORES ========== -->
+    <section id="sabores" class="sabores">
+        <div class="container">
+            <h2>Nossos sabores especiais</h2>
+            <p class="subtitulo">Escolha o seu favorito e delicie-se</p>
+
+            <div class="cards-sabores">
+                <div class="card-sabor">
+                    <div class="card-image">
+                        <img src="./img/About-img.jpg" alt="Pudim Tradicional">
+                    </div>
+                    <div class="card-info">
+                        <h3>Grande</h3>
+
+                        <div class="preco">R$ 60,00</div>
+                        <div class="quantidade-pedido">
+                            <button class="btn-qtd btn-menos" data-sabor="Grande" data-preco="60">−</button>
+                            <input type="number" class="input-qtd" value="0" min="0" max="1000000" data-sabor="Grande"
+                                data-preco="60" aria-label="Quantidade Pudim Grande">
+                            <button class="btn-qtd btn-mais" data-sabor="Grande" data-preco="60">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-sabor">
+                    <div class="card-image">
+                        <img src="./img/menu-2.jpg" alt="Pudim de Pequeno">
+                    </div>
+                    <div class="card-info">
+                        <h3>Pequeno</h3>
+
+                        <div class="preco">R$ 15,00</div>
+                        <div class="quantidade-pedido">
+                            <button class="btn-qtd btn-menos" data-sabor="Pequeno" data-preco="15">−</button>
+                            <input type="number" class="input-qtd" value="0" min="0" max="1000000" data-sabor="Pequeno"
+                                data-preco="15" aria-label="Quantidade Pudim Pequeno">
+                            <button class="btn-qtd btn-mais" data-sabor="Pequeno" data-preco="15">+</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- ========== SEÇÃO DEPOIMENTOS ========== -->
+    <section id="depoimentos" class="depoimentos">
+        <div class="container">
+            <div class="depoimentos-top">
+                <h2>O que nossos clientes dizem</h2>
+                <button id="btnAdicionarDepoimento" class="btn-adicionar-depoimento">
+                    <i class="fas fa-plus"></i> Adicionar depoimento
+                </button>
+            </div>
+            <div class="cards-depoimentos">
+                <div class="card-depoimento">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Melhor pudim que já comi! Textura perfeita e a calda é divina. Recomendo muito!"</p>
+                    <div class="cliente">
+                        <strong>Ana Silva</strong>
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-depoimento">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Comprei para o aniversário da minha mãe e foi um sucesso! Todos elogiaram. O de coco é
+                        sensacional."</p>
+                    <div class="cliente">
+                        <strong>Carlos Mendes</strong>
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-depoimento">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Entrega rápida e produto muito bem embalado. O pudim chegou intacto e delicioso!"</p>
+                    <div class="cliente">
+                        <strong>Mariana Costa</strong>
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SEÇÃO CONTATO ========== -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="contato-info">
+                <h2>Entre em contato</h2>
+                <p>Faça seu pedido ou tire suas dúvidas</p>
+
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Telefone / WhatsApp</strong>
+                        <p>+55 (19) 99775-7285</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Endereço</strong>
+                        <p>Rua agudos 155 - Perdizes, Piracicaba - SP</p>
+                    </div>
+                </div>
+
+                <!-- Mapa embutido -->
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps?q=Rua+agudos+155+Perdizes+Piracicaba+SP&output=embed"
+                        width="100%" height="250" title="Mapa — Pudim do Berna" allowfullscreen loading="lazy"></iframe>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Horário de funcionamento</strong>
+                        <p>Todos os dias até (Fériados)</p>
+                    </div>
+                </div>
+
+                <div class="redes-sociais">
+                    <a href="https://wa.me/5519997757285" target="_blank" rel="noopener" title="WhatsApp"
+                        class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/pudimdoberna?igsh=dXllcmFocXNqdXBr" target="_blank"
+                        rel="noopener" title="Instagram" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1P44AyMNZP/?mibextid=wwXIfr" target="_blank" rel="noopener"
+                        title="Facebook" class="social-icon facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contato-form">
+                <form id="formContato">
+                    <input type="text" placeholder="Seu nome" id="nome" required>
+                    <input type="email" placeholder="Seu e-mail" id="email" required>
+
+                    <label for="localizacao" class="label-input">Localização</label>
+                    <select id="localizacao" required>
+                        <option value="Perdizes" data-frete="3" selected>Perdizes - R$ 3,00</option>
+                        <option value="SemEntrega" data-frete="0">Retirar no local / Eu não quero entrega</option>
+                    </select>
+                    <p class="frete-texto">Frete estimado: <span id="freteValor">R$ 0,00</span></p>
+
+                    <!-- Seletor de sabor -->
+                    <label for="saborSelect" class="label-input">Sabor</label>
+                    <select id="saborSelect">
+                        <option value="Tradicional" selected>Tradicional</option>
+                    </select>
+                    <input type="text" id="saborOutro" placeholder="Descreva o sabor">
+
+                    <!-- Formas de pagamento com logos -->
+                    <div class="secao-pagamento">
+                        <p><strong>Escolha a forma de pagamento</strong></p>
+                        <div class="formas-pagamento">
+                            <label class="card-pagamento card-ativo">
+                                <input type="radio" name="pagamento" value="Dinheiro" checked hidden>
+                                <div class="icon-pagamento">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                </div>
+                                <span>Dinheiro</span>
+                            </label>
+
+                            <label class="card-pagamento">
+                                <input type="radio" name="pagamento" value="PIX" hidden>
+                                <div class="icon-pagamento pix-logo">
+                                    <i class="fas fa-qrcode"></i>
+                                </div>
+                                <span>PIX</span>
+                            </label>
+
+                            <label class="card-pagamento">
+                                <input type="radio" name="pagamento" value="Débito Online" hidden>
+                                <div class="icon-pagamento">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <span>Débito</span>
+                            </label>
+
+                            <!-- iFood option removed per request -->
+                        </div>
+                    </div>
+
+                    <textarea placeholder="Sua mensagem" id="mensagem" rows="5"></textarea>
+                    <button type="submit" class="btn-enviar">Enviar pedido</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MODAIS DE PAGAMENTO ========== -->
+    <!-- Modal PIX -->
+    <div id="modalPix" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Pagamento via PIX</h2>
+            <div class="pix-info">
+                <p><strong>Escaneie o QR Code ou copie a chave:</strong></p>
+                <div id="qrCodePix" class="qr-code-container"></div>
+                <input type="text" id="chavePix" placeholder="Chave PIX será exibida aqui" readonly class="chave-pix">
+                <button class="btn-copiar" onclick="copiarChavePix()">Copiar Chave PIX</button>
+                <p class="info-pagamento"><strong>Total a pagar:</strong> <span id="totalPixE" class="valor-total">R$
+                        0,00</span></p>
+                <button class="btn-confirmar" onclick="confirmarPagamentoPix()">Confirmar Pagamento</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- iFood modal removed -->
+
+    <!-- Modal Cartão -->
+    <div id="modalCartao" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Pagamento com Cartão</h2>
+            <form id="formCartao" class="form-cartao">
+                <div class="form-group">
+                    <label>Número do Cartão</label>
+                    <input type="text" id="numeroCartao" placeholder="0000 0000 0000 0000" maxlength="19" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Validade</label>
+                        <input type="text" id="validadeCartao" placeholder="MM/AA" maxlength="5" required>
+                    </div>
+                    <div class="form-group">
+                        <label>CVV</label>
+                        <input type="text" id="cvvCartao" placeholder="000" maxlength="4" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Nome do Titular</label>
+                    <input type="text" id="titularCartao" placeholder="Como aparece no cartão" required>
+                </div>
+                <p class="info-pagamento"><strong>Total a pagar:</strong> <span id="totalCartaoE" class="valor-total">R$
+                        0,00</span></p>
+                <button type="submit" class="btn-confirmar">Confirmar Pagamento</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Dinheiro -->
+    <div id="modalDinheiro" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Pagamento em Dinheiro</h2>
+            <div class="info-dinheiro">
+                <i class="fas fa-money-bill-wave icon-dinheiro"></i>
+                <p><strong>Seu pedido foi registrado!</strong></p>
+                <p>O pagamento em dinheiro será efetuado <strong>na entrega</strong>.</p>
+                <p class="info-pagamento"><strong>Total a pagar:</strong> <span id="totalDinheiroE"
+                        class="valor-total">R$ 0,00</span></p>
+                <p class="info-email">Um e-mail de confirmação será enviado para <span id="emailConfirmacao"></span></p>
+                <button class="btn-confirmar" onclick="confirmarPagamentoDinheiro()">Finalizar Pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Adicionar Depoimento -->
+    <div id="modalDepoimento" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Adicionar depoimento</h2>
+            <form id="formDepoimento" class="form-depoimento">
+                <div class="form-group">
+                    <label for="nomeDepoimento">Nome</label>
+                    <input type="text" id="nomeDepoimento" placeholder="Seu nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="textoDepoimento">Comentário</label>
+                    <textarea id="textoDepoimento" rows="4" placeholder="Escreva sua opinião" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="estrelasDepoimento">Avaliação</label>
+                    <select id="estrelasDepoimento">
+                        <option value="5">⭐⭐⭐⭐⭐</option>
+                        <option value="4">⭐⭐⭐⭐</option>
+                        <option value="3">⭐⭐⭐</option>
+                        <option value="2">⭐⭐</option>
+                        <option value="1">⭐</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-confirmar">Enviar depoimento</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-candy-cane"></i>
+                    <span>Pudim do Berna</span>
+                    <p>O sabor que lembra sua avó</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#sabores">Sabores</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes sociais</h4>
+                    <a href="https://wa.me/5519997757285" target="_blank" rel="noopener" title="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/pudimdoberna?igsh=dXllcmFocXNqdXBr" target="_blank"
+                        rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/1P44AyMNZP/?mibextid=wwXIfr" target="_blank" rel="noopener"
+                        title="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pudim do Berna - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript do projeto -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
